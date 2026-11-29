@@ -1,7 +1,15 @@
 # Hi there 👋 I'm Sharique Faizi
 
+**Backend & Applied AI Engineer** · Java · Kafka · AWS · LangGraph · MCP
+🏅 **AWS Certified Generative AI Developer – Professional** · AWS Certified Developer – Associate
+📍 Bangalore, India · ✈️ Open to relocation (UK & EU)
+
 ## 👨‍💻 About Me
 I'm a **Backend & Cloud Engineer with 7+ years of experience** building distributed systems in Java and Spring Boot. I currently work as a **Software Engineering Professional at British Telecom (BT)** in Bangalore, where I build enterprise microservices, event-driven pipelines and agentic AI workflows. Before BT, I built Java microservices at **Accenture** (for Prudential Financial) and **Oracle** (Oracle Financial Services – KYC and regulatory workflows).
+
+## 📌 Featured Projects
+- **[backend-portfolio-projects](https://github.com/shariquefaizi94-beep/backend-portfolio-projects)** – distributed workflow orchestration, event-driven microservices and real-time streaming analytics (Java 21, Spring Boot, Kafka, PostgreSQL, Redis, Elasticsearch)
+- **[assumption-os](https://github.com/shariquefaizi94-beep/assumption-os)** – finds the hidden assumptions in a codebase (Kafka ordering, idempotency, transaction boundaries) and turns them into verified invariants: AI proposes, evidence confirms (Python)
 
 ## 🚀 What I Do
 
@@ -25,7 +33,7 @@ I'm a **Backend & Cloud Engineer with 7+ years of experience** building distribu
 - **Distributed systems reliability** – correctness under failure, at scale
 
 ## 🤝 Open for Collaboration
-Open-source backend, event-driven or agentic-AI projects – check out [backend-portfolio-projects](https://github.com/shariquefaizi94-beep/backend-portfolio-projects) and [assumption-os](https://github.com/shariquefaizi94-beep/assumption-os).
+Open-source backend, event-driven or agentic-AI projects, and **backend, platform or applied-AI roles in the UK and EU**.
 
 ## 💬 Ask Me About
 Kafka, Spring Boot microservices, MCP servers, LangGraph agents, and zero-downtime migrations.
@@ -40,6 +48,9 @@ I mentor a 9-engineer cross-geography team, and bringing AI-assisted development
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Quarkus](https://img.shields.io/badge/quarkus-%234794EB.svg?style=for-the-badge&logo=quarkus&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
