@@ -31,6 +31,13 @@ A vendor-neutral learning path for engineers building **reliable AI agents and p
 
 - [Enterprise RAG](production-ai-engineering-playbook/enterprise_rag/README.md): scoped retrieval, rank fusion, evidence validation and 16 additional tests
 
+- [Java AI Engineering](production-ai-engineering-playbook/java_ai/README.md): Java 21 policy gateway and Spring AI integration design
+- [AWS Generative AI](production-ai-engineering-playbook/aws_genai/README.md): Bedrock Converse request adapter and guardrail configuration
+- [LLMOps and AI Observability](production-ai-engineering-playbook/llmops/README.md): metrics and release gates
+- [AI System Design](production-ai-engineering-playbook/system_design/README.md): design case studies and capacity planning
+
+**v0.4 · Seven starter modules · 54 Python tests + 6 Java checks passed locally.**
+
 ## Start here — Engineering field guides
 
 Practical resources for engineers building distributed systems and AI-powered products.
