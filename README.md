@@ -29,6 +29,8 @@ A vendor-neutral learning path for engineers building **reliable AI agents and p
 
 [Start learning →](production-ai-engineering-playbook/README.md) · [Run the lab →](production-ai-engineering-playbook/engine.py)
 
+- [Enterprise RAG](production-ai-engineering-playbook/enterprise_rag/README.md): scoped retrieval, rank fusion, evidence validation and 16 additional tests
+
 ## Start here — Engineering field guides
 
 Practical resources for engineers building distributed systems and AI-powered products.
