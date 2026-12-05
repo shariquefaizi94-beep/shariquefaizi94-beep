@@ -40,7 +40,7 @@ python -m traceproof --policy examples/policy.json --trace examples/violations.j
 
 The first command exits 0; the second exits 1. Use `--format json` for CI or programmatic consumption. Exit code 2 means malformed or unreadable input; treat both 1 and 2 as blocked releases.
 
-Optional local package installation: `python -m pip install .` exposes the `traceproof` command. The distribution has not been published to PyPI.
+Optional local package installation: `python -m pip install .` exposes the `traceproof` command. The distribution has not been published to PyPI. A verified installable wheel is available from the [CI run artifacts](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/runs/47487920999) (artifact retention is 14 days).
 
 ## What it verifies
 
@@ -89,7 +89,7 @@ Try asking your agent: "Check this redacted execution trace against this indepen
 | [LangGraph](docs/langgraph.md) | Actual StateGraph integration emitting a scoped trace at application boundaries |
 | [Spring AI](integrations/spring-ai/README.md) | Java 21 FunctionToolCallback wrapper writing schema-v1 JSONL |
 | [Local web playground](docs/playground.md) | Editable policy and trace, synthetic examples, same Python verifier behind a loopback-only HTTP service |
-| [Static product website](website/index.html) | Host-ready single-page product introduction with recorded examples |
+| [Static product website](website/index.html) | Host-ready single-page product introduction with recorded examples; [manual Pages deploy workflow](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof-pages.yml) prepared |
 | [Package & release guide](docs/release.md) | Wheel build, installation smoke tests and distribution checklist |
 
 Run the playground from the project directory:
