@@ -26,7 +26,9 @@ TraceProof is a local-first CLI and MCP verification tool for AI-agent audit tra
 
 [**Get started**](traceproof/README.md#quick-start) · [See a reproducible example](traceproof/README.md#showcase) · [Connect an AI agent](traceproof/README.md#connect-an-ai-agent)
 
-**v0.1.0 · 33 local tests passed, including an MCP stdio integration test.**
+[LangGraph adapter](traceproof/docs/langgraph.md) · [Spring AI adapter](traceproof/integrations/spring-ai/README.md) · [Local web playground](traceproof/docs/playground.md)
+
+**v0.2.0 · 50 tests passed in GitHub Actions (47 Python + 3 Java).** [Verified CI run](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/runs/47487788691)
 
 ## Engineering knowledge hub — Production AI Engineering Playbook
 
