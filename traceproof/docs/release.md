@@ -1,3 +1,5 @@
+> **Historical instructions.** The canonical release workflow and Trusted Publisher setup now live in [the standalone TraceProof repository](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/release.md). Do not register a publisher for this historical snapshot.
+
 # Distribution and hosting
 
 Version 0.2.0 is a local package installed from this source tree. Build a wheel and source archive with a trusted Python build environment:
