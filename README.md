@@ -1,8 +1,6 @@
 <div align="center">
 
-# Sharique Faizi
-
-### Backend & Applied AI Engineer | Distributed Systems | Cloud Platforms
+![Sharique Faizi — Backend & Applied AI Engineer](assets/profile-banner.svg)
 
 **Building reliable systems at scale — from event-driven microservices to evidence-grounded AI agents.**
 
