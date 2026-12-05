@@ -16,17 +16,17 @@ Bengaluru, India · Open to global relocation
 
 ---
 
-## Flagship tool — TraceProof
+## Flagship open-source project — TraceProof
 
-[![TraceProof — Verify AI agent execution traces](traceproof/assets/traceproof.svg)](traceproof/README.md)
+[![TraceProof — Verify AI agent execution traces](traceproof/assets/traceproof.svg)](https://github.com/shariquefaizi94-beep/traceproof)
 
 **Your agent reports success. Verify the execution evidence.**
 
-TraceProof is a local-first CLI and MCP verification tool for AI-agent audit traces: tenant and tool scope, independent approval, replay detection, citation provenance and budgets.
+TraceProof is my MIT-licensed, standalone open-source CLI and MCP verification tool for AI-agent audit traces: tenant and tool scope, independent approval, replay detection, citation provenance and budgets.
 
-[**Get started**](traceproof/README.md#quick-start) · [See a reproducible example](traceproof/README.md#showcase) · [Connect an AI agent](traceproof/README.md#connect-an-ai-agent)
+[**Get started**](https://github.com/shariquefaizi94-beep/traceproof#quick-start) · [See a reproducible example](https://github.com/shariquefaizi94-beep/traceproof#showcase) · [Connect an AI agent](https://github.com/shariquefaizi94-beep/traceproof#connect-an-ai-agent)
 
-[LangGraph adapter](traceproof/docs/langgraph.md) · [Spring AI adapter](traceproof/integrations/spring-ai/README.md) · [Local web playground](traceproof/docs/playground.md)
+[LangGraph adapter](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/langgraph.md) · [Spring AI adapter](https://github.com/shariquefaizi94-beep/traceproof/blob/main/integrations/spring-ai/README.md) · [Local web playground](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/playground.md)
 
 **v0.2.0 · 50 tests passed in GitHub Actions (47 Python + 3 Java).** [Verified CI run](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/runs/47487788691)
 
