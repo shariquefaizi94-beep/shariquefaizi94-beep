@@ -4,6 +4,7 @@
 
 **Your agent says it worked. TraceProof checks the evidence.**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-167D70?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.2.0-167D70?style=flat-square)](pyproject.toml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![MCP](https://img.shields.io/badge/MCP-stdio-405873?style=flat-square)](traceproof/mcp_server.py)
