@@ -1,76 +1,64 @@
-# Hi there 👋 I'm Sharique Faizi
+<div align="center">
 
-**Backend & Applied AI Engineer** · Java · Kafka · AWS · LangGraph · MCP
-🏅 **AWS Certified Generative AI Developer – Professional** · AWS Certified Developer – Associate
-📍 Bangalore, India · ✈️ Open to relocation (UK & EU)
+# Sharique Faizi
 
-## 👨‍💻 About Me
-I'm a **Backend & Cloud Engineer with 7+ years of experience** building distributed systems in Java and Spring Boot. I currently work as a **Software Engineering Professional at British Telecom (BT)** in Bangalore, where I build enterprise microservices, event-driven pipelines and agentic AI workflows. Before BT, I built Java microservices at **Accenture** (for Prudential Financial) and **Oracle** (Oracle Financial Services – KYC and regulatory workflows).
+### Backend & Applied AI Engineer | Distributed Systems | Cloud Platforms
 
-## 📌 Featured Projects
-- **[backend-portfolio-projects](https://github.com/shariquefaizi94-beep/backend-portfolio-projects)** – distributed workflow orchestration, event-driven microservices and real-time streaming analytics (Java 21, Spring Boot, Kafka, PostgreSQL, Redis, Elasticsearch)
-- **[assumption-os](https://github.com/shariquefaizi94-beep/assumption-os)** – finds the hidden assumptions in a codebase (Kafka ordering, idempotency, transaction boundaries) and turns them into verified invariants: AI proposes, evidence confirms (Python)
+**Building reliable systems at scale — from event-driven microservices to evidence-grounded AI agents.**
 
-## 🚀 What I Do
+![AWS GenAI Professional](https://img.shields.io/badge/AWS-Certified_Generative_AI_Developer_Professional-FF9900?style=for-the-badge&logoColor=white)
+![AWS Developer Associate](https://img.shields.io/badge/AWS-Certified_Developer_Associate-232F3E?style=for-the-badge)
 
-### ⚙️ Backend & Distributed Systems
-- Java 17/21 + Spring Boot microservices integrated across large enterprise landscapes
-- Event-driven architecture with **Kafka** – exactly-once semantics, schema evolution, idempotency and replayability
-- Workflow orchestration with **BPMN 2.0 / DMN** (jBPM, RHPAM, IBM BAMOE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sharique-faizi)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:shariquefaizi94@gmail.com)
 
-### 🤖 Agentic AI
-- **LangGraph** agent workflows running 500+ processes a day at 95% completion
-- An **MCP server** with 15+ tools used by Claude, Gemini and GPT-4 clients
-- Guardrails, PII masking, prompt-injection defence and human-in-the-loop controls
-- Evaluation-led optimisation that improved model accuracy by 15%
+Bengaluru, India · Open to global relocation
 
-### ☁️ Cloud & DevOps
-- AWS (Lambda, ECS/Fargate, API Gateway, Aurora, DynamoDB, Bedrock), Kubernetes/EKS, Helm, Docker, Terraform
-- CI/CD with GitHub Actions, GitLab CI and Azure DevOps, with SonarQube quality gates
+</div>
 
-## 🌱 Interests
-- **Agentic AI in production** – making LLM agents safe, observable and measurable
-- **Distributed systems reliability** – correctness under failure, at scale
+---
 
-## 🤝 Open for Collaboration
-Open-source backend, event-driven or agentic-AI projects, and **backend, platform or applied-AI roles in the UK and EU**.
+## Engineering impact
 
-## 💬 Ask Me About
-Kafka, Spring Boot microservices, MCP servers, LangGraph agents, and zero-downtime migrations.
+| Production scale | Event streaming | Technical leadership | Experience |
+| :---: | :---: | :---: | :---: |
+| **1M+** requests/day | **2M+** events/day | **9** engineers | **7+** years |
 
-## ⚡ Fun Fact
-I mentor a 9-engineer cross-geography team, and bringing AI-assisted development (Claude Code, GitHub Copilot, Kiro) into our workflow cut per-feature delivery time by 40%.
+I design and operate distributed systems at **British Telecom**, with a focus on Java, Spring Boot, Kafka and AWS. Previously, I worked at Accenture and Oracle Financial Services. My current focus combines backend reliability with agentic AI, grounded retrieval, evaluation and human-in-the-loop automation.
 
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharique-faizi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shariquefaizi94@gmail.com)
+## Selected projects
 
-## 💻 Tech Stack
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Quarkus](https://img.shields.io/badge/quarkus-%234794EB.svg?style=for-the-badge&logo=quarkus&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/helm-%230F1689.svg?style=for-the-badge&logo=helm&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
+| Project | Engineering focus |
+| :--- | :--- |
+| [**Backend Engineering Portfolio**](https://github.com/shariquefaizi94-beep/backend-portfolio-projects) | Six original Java 21 / Spring Boot projects covering sagas, transactional outbox, streaming, APIs, Kubernetes and observability. |
+| [**AssumptionOS**](https://github.com/shariquefaizi94-beep/assumption-os) | AI-assisted discovery of software assumptions and deterministic verification of invariants. |
+| [**ServeWell IT Support Agent**](https://github.com/shariquefaizi94-beep/servewell-it-support-agent) | Offline-capable agentic AI proof of concept with hybrid retrieval, grounded guidance, policy-gated actions and audit trails. |
+
+## What I build
+
+| Distributed systems | Applied AI | Cloud & platform |
+| :--- | :--- | :--- |
+| Event-driven microservices | LangGraph workflows | AWS & Kubernetes |
+| Kafka, idempotency, replay | MCP tool integrations | CI/CD & infrastructure as code |
+| BPMN / DMN orchestration | Evaluation & guardrails | Observability & SLOs |
+| APIs, caching, data platforms | Human-in-the-loop automation | Security & resilience |
+
+## Technology stack
+
+**Backend & data**
+
+![Java](https://img.shields.io/badge/Java_17%2F21-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch)
+
+**AI engineering**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-334155?style=flat-square) ![Bedrock](https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain)
+
+**Cloud & reliability**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Let’s connect
+
+I'm interested in senior backend, platform and applied AI engineering opportunities, especially teams building reliable AI-enabled products and large-scale distributed systems.
+
+**AI may propose. Evidence must prove.**
