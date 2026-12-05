@@ -40,6 +40,13 @@ jobs:
           python -c "from importlib.resources import files; assert files('traceproof').joinpath('web','index.html').is_file()"
           traceproof --help
           traceproof-playground --help
+      - name: Upload verified wheel
+        uses: actions/upload-artifact@v4
+        with:
+          name: traceproof-wheel
+          path: ${{ runner.temp }}/wheels/*.whl
+          if-no-files-found: error
+          retention-days: 14
   spring-ai:
     runs-on: ubuntu-latest
     timeout-minutes: 12
