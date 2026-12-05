@@ -16,7 +16,19 @@ Bengaluru, India · Open to global relocation
 
 ---
 
-## Flagship project — Production AI Engineering Playbook
+## Flagship tool — TraceProof
+
+[![TraceProof — Verify AI agent execution traces](traceproof/assets/traceproof.svg)](traceproof/README.md)
+
+**Your agent reports success. Verify the execution evidence.**
+
+TraceProof is a local-first CLI and MCP verification tool for AI-agent audit traces: tenant and tool scope, independent approval, replay detection, citation provenance and budgets.
+
+[**Get started**](traceproof/README.md#quick-start) · [See a reproducible example](traceproof/README.md#showcase) · [Connect an AI agent](traceproof/README.md#connect-an-ai-agent)
+
+**v0.1.0 · 33 local tests passed, including an MCP stdio integration test.**
+
+## Engineering knowledge hub — Production AI Engineering Playbook
 
 [![Explore the playbook](https://img.shields.io/badge/Explore-Production_AI_Engineering_Playbook-147D70?style=for-the-badge)](production-ai-engineering-playbook/README.md)
 
