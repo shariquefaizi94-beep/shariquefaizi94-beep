@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![MCP](https://img.shields.io/badge/MCP-stdio-405873?style=flat-square)](traceproof/mcp_server.py)
 [![TraceProof checks](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml/badge.svg)](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml)
-[![Tests](https://img.shields.io/badge/local%20tests-45%20passed-167D70?style=flat-square)](tests/)
+[![Tests](https://img.shields.io/badge/CI%20tests-50%20passed-167D70?style=flat-square)](tests/)
 [![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/shariquefaizi94-beep?style=flat-square)](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/stargazers)
 
 [Quick start](#quick-start) · [Showcase](#showcase) · [Connect an AI agent](#connect-an-ai-agent) · [Trace format](docs/format.md)
@@ -106,7 +106,7 @@ Open http://127.0.0.1:8765. The server is a local development tool, not a public
 python -m unittest discover -v
 ```
 
-A scoped [GitHub Actions workflow](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml) runs the tests when TraceProof files change. The v0.2 local suite passed 45 tests and skipped two optional LangGraph integration tests. GitHub Actions includes the optional dependencies, the Java adapter, package build and cross-language verification. The MCP test is skipped if the optional SDK is absent. The framework examples are synthetic and do not call a live model. No package has been uploaded to PyPI or website deployed.
+A scoped [GitHub Actions workflow](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml) runs the tests when TraceProof files change. The v0.2 GitHub Actions run passed 47 Python tests (including LangGraph and MCP integration) and 3 Java Spring AI tests, plus wheel build and cross-language verification. [Verified run](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/runs/47487788691). The local suite passed 45 tests and skipped two optional LangGraph tests because the dependency was absent locally. The MCP test is skipped if the optional SDK is absent. The framework examples are synthetic and do not call a live model. No package has been uploaded to PyPI or website deployed.
 
 ## Limitations
 
