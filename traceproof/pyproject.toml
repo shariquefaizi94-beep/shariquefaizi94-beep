@@ -13,6 +13,12 @@ authors = [{name = "Sharique Faizi"}]
 readme = "README.md"
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/tree/main/traceproof"
+Repository = "https://github.com/shariquefaizi94-beep/shariquefaizi94-beep"
+Documentation = "https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/tree/main/traceproof/docs"
+Issues = "https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/issues"
+
 [project.optional-dependencies]
 mcp = ["mcp>=1.29.0,<2"]
 langgraph = ["langgraph==1.0.5"]
