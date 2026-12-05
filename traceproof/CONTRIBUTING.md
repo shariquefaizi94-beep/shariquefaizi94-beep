@@ -9,4 +9,4 @@ Help improve trace verification with reproducible fixtures, explicit invariants 
 
 Do not submit real customer logs, secret tokens, personal data or proprietary prompts. For suspected security issues, avoid public disclosure of exploitable details or sensitive evidence; contact the repository owner privately through an existing trusted channel.
 
-The repository is public; a dedicated distribution license has not yet been selected. Confirm applicable permissions before redistribution.
+TraceProof is available under the [MIT License](LICENSE). Contributions to TraceProof should be compatible with that license; third-party dependencies retain their own licenses.
