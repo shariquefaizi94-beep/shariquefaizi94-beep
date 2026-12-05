@@ -36,7 +36,7 @@ TraceProof is my MIT-licensed, standalone open-source CLI and MCP verification t
 
 AgentDelta tests combinations of model, prompt, retrieval, tools, access and guardrail changes, using TraceProof as an independent policy verifier. The included deterministic fixture isolates an unapproved write attempt caused by a knowledge-base and access change acting together.
 
-**12 synthetic trials · 4 configurations · 37 local tests.** Real opt-in Amazon Bedrock and AgentCore adapters, KMS report signing, container deployment template and an interactive report explorer. Live AWS testing is a planned milestone.
+**12 synthetic trials · 4 configurations · 37 tests passing on Python 3.10 and 3.12.** [Verified GitHub Actions run](https://github.com/shariquefaizi94-beep/AgentDelta/actions/runs/47510893422). Real opt-in Amazon Bedrock and AgentCore adapters, KMS report signing, container deployment template and an interactive report explorer. Live AWS testing is a planned milestone.
 
 [Explore the project](https://github.com/shariquefaizi94-beep/AgentDelta) · [Architecture](https://github.com/shariquefaizi94-beep/AgentDelta/blob/main/docs/architecture.md) · [AIP-C01 skill map](https://github.com/shariquefaizi94-beep/AgentDelta/blob/main/docs/certification-map.md)
 
