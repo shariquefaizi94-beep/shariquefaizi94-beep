@@ -18,7 +18,7 @@ Bengaluru, India · Open to global relocation
 
 ## Flagship open-source project — TraceProof
 
-[![TraceProof — Verify AI agent execution traces](traceproof/assets/traceproof.svg)](https://github.com/shariquefaizi94-beep/traceproof)
+[![TraceProof — Verify AI agent execution traces](https://raw.githubusercontent.com/shariquefaizi94-beep/traceproof/main/assets/traceproof.svg)](https://github.com/shariquefaizi94-beep/traceproof)
 
 **Your agent reports success. Verify the execution evidence.**
 
@@ -28,7 +28,7 @@ TraceProof is my MIT-licensed, standalone open-source CLI and MCP verification t
 
 [LangGraph adapter](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/langgraph.md) · [Spring AI adapter](https://github.com/shariquefaizi94-beep/traceproof/blob/main/integrations/spring-ai/README.md) · [Local web playground](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/playground.md)
 
-**v0.2.0 · 50 tests passed in GitHub Actions (47 Python + 3 Java).** [Verified CI run](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/runs/47487788691)
+[![TraceProof checks](https://github.com/shariquefaizi94-beep/traceproof/actions/workflows/traceproof.yml/badge.svg)](https://github.com/shariquefaizi94-beep/traceproof/actions/workflows/traceproof.yml) [![PyPI](https://img.shields.io/pypi/v/traceproof-agent-audit?style=flat-square&color=167D70)](https://pypi.org/project/traceproof-agent-audit/)
 
 ## Engineering knowledge hub — Production AI Engineering Playbook
 
@@ -40,17 +40,15 @@ A vendor-neutral learning path for engineers building **reliable AI agents and p
 - Evaluation, release gates and operational failure drills
 - Runnable Python policy-gated agent lab with seven regression tests
 - [Agentic AI Engineering](production-ai-engineering-playbook/agentic_ai/README.md): tool authorization, independent human review and 12 additional tests
-
-[Start learning →](production-ai-engineering-playbook/README.md) · [Run the lab →](production-ai-engineering-playbook/engine.py)
-
 - [Enterprise RAG](production-ai-engineering-playbook/enterprise_rag/README.md): scoped retrieval, rank fusion, evidence validation and 16 additional tests
-
 - [Java AI Engineering](production-ai-engineering-playbook/java_ai/README.md): Java 21 policy gateway and Spring AI integration design
 - [AWS Generative AI](production-ai-engineering-playbook/aws_genai/README.md): Bedrock Converse request adapter and guardrail configuration
 - [LLMOps and AI Observability](production-ai-engineering-playbook/llmops/README.md): metrics and release gates
 - [AI System Design](production-ai-engineering-playbook/system_design/README.md): design case studies and capacity planning
 
 **v0.4 · Seven starter modules · 54 Python tests + 6 Java checks passed locally.**
+
+[Start learning →](production-ai-engineering-playbook/README.md) · [Run the lab →](production-ai-engineering-playbook/engine.py)
 
 ## Start here — Engineering field guides
 
