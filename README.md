@@ -24,7 +24,7 @@ Bengaluru, India · Open to global relocation
 
 TraceProof is my MIT-licensed, standalone open-source CLI and MCP verification tool for AI-agent audit traces: tenant and tool scope, independent approval, replay detection, citation provenance and budgets.
 
-[**Get started**](https://github.com/shariquefaizi94-beep/traceproof#quick-start) · [See a reproducible example](https://github.com/shariquefaizi94-beep/traceproof#showcase) · [Connect an AI agent](https://github.com/shariquefaizi94-beep/traceproof#connect-an-ai-agent)
+[**Live website**](https://shariquefaizi94-beep.github.io/traceproof/) · [**Download release**](https://github.com/shariquefaizi94-beep/traceproof/releases/tag/v0.2.0) · [**Get started**](https://github.com/shariquefaizi94-beep/traceproof#quick-start) · [See a reproducible example](https://github.com/shariquefaizi94-beep/traceproof#showcase) · [Connect an AI agent](https://github.com/shariquefaizi94-beep/traceproof#connect-an-ai-agent)
 
 [LangGraph adapter](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/langgraph.md) · [Spring AI adapter](https://github.com/shariquefaizi94-beep/traceproof/blob/main/integrations/spring-ai/README.md) · [Local web playground](https://github.com/shariquefaizi94-beep/traceproof/blob/main/docs/playground.md)
 
