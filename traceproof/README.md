@@ -4,11 +4,11 @@
 
 **Your agent says it worked. TraceProof checks the evidence.**
 
-[![Version](https://img.shields.io/badge/version-0.1.0-167D70?style=flat-square)](pyproject.toml)
+[![Version](https://img.shields.io/badge/version-0.2.0-167D70?style=flat-square)](pyproject.toml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![MCP](https://img.shields.io/badge/MCP-stdio-405873?style=flat-square)](traceproof/mcp_server.py)
 [![TraceProof checks](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml/badge.svg)](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml)
-[![Tests](https://img.shields.io/badge/local%20tests-33%20passed-167D70?style=flat-square)](tests/)
+[![Tests](https://img.shields.io/badge/local%20tests-45%20passed-167D70?style=flat-square)](tests/)
 [![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/shariquefaizi94-beep?style=flat-square)](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/stargazers)
 
 [Quick start](#quick-start) · [Showcase](#showcase) · [Connect an AI agent](#connect-an-ai-agent) · [Trace format](docs/format.md)
@@ -82,13 +82,31 @@ Register the server as a local **stdio** server with your MCP host, using the ab
 
 Try asking your agent: "Check this redacted execution trace against this independently supplied policy. Explain the findings and cite their line numbers."
 
+## Framework adapters and interactive playground
+
+| Integration | What is implemented |
+|---|---|
+| [LangGraph](docs/langgraph.md) | Actual StateGraph integration emitting a scoped trace at application boundaries |
+| [Spring AI](integrations/spring-ai/README.md) | Java 21 FunctionToolCallback wrapper writing schema-v1 JSONL |
+| [Local web playground](docs/playground.md) | Editable policy and trace, synthetic examples, same Python verifier behind a loopback-only HTTP service |
+| [Static product website](website/index.html) | Host-ready single-page product introduction with recorded examples |
+| [Package & release guide](docs/release.md) | Wheel build, installation smoke tests and distribution checklist |
+
+Run the playground from the project directory:
+
+```bash
+python -m traceproof.playground
+```
+
+Open http://127.0.0.1:8765. The server is a local development tool, not a public service.
+
 ## Test it
 
 ```bash
 python -m unittest discover -v
 ```
 
-A scoped [GitHub Actions workflow](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml) runs the tests when TraceProof files change. The local suite passed 33 tests, including a live stdio MCP client/server integration using SDK 1.29.0. The MCP test is skipped if the optional SDK is absent.
+A scoped [GitHub Actions workflow](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml) runs the tests when TraceProof files change. The v0.2 local suite passed 45 tests and skipped two optional LangGraph integration tests. GitHub Actions includes the optional dependencies, the Java adapter, package build and cross-language verification. The MCP test is skipped if the optional SDK is absent. The framework examples are synthetic and do not call a live model. No package has been uploaded to PyPI or website deployed.
 
 ## Limitations
 
