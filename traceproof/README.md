@@ -1,3 +1,5 @@
+> **TraceProof has moved to its own repository.** Visit [`shariquefaizi94-beep/traceproof`](https://github.com/shariquefaizi94-beep/traceproof) for the canonical source code, issues, documentation, release builds, and future updates. This directory is retained as a historical snapshot.
+
 <div align="center">
 
 <img src="assets/traceproof.svg" alt="TraceProof: verify AI agent executions against policy" width="1000"/>
