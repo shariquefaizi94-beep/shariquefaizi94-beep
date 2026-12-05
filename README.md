@@ -16,6 +16,17 @@ Bengaluru, India · Open to global relocation
 
 ---
 
+## Start here — Engineering field guides
+
+Practical resources for engineers building distributed systems and AI-powered products.
+
+| Read | Learn |
+| :--- | :--- |
+| [**Distributed systems: production readiness checklist**](guides/distributed-systems.md) | Idempotency, Kafka delivery, transactional outbox, failure drills and SLOs |
+| [**Reliable AI agents: engineering checklist**](guides/reliable-ai-agents.md) | Reference architecture, policy-gated tools, grounding, evaluation and safety testing |
+
+If these resources help, explore the implementations below, star the repository or share a concrete improvement through [GitHub Issues](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/issues).
+
 ## Engineering impact
 
 | Production scale | Event streaming | Technical leadership | Experience |
@@ -24,7 +35,7 @@ Bengaluru, India · Open to global relocation
 
 I design and operate distributed systems at **British Telecom**, with a focus on Java, Spring Boot, Kafka and AWS. Previously, I worked at Accenture and Oracle Financial Services. My current focus combines backend reliability with agentic AI, grounded retrieval, evaluation and human-in-the-loop automation.
 
-## Selected projects
+## Explore my open-source projects
 
 | Project | Engineering focus |
 | :--- | :--- |
