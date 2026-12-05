@@ -25,6 +25,7 @@ A vendor-neutral learning path for engineers building **reliable AI agents and p
 - Reference architectures and trust boundaries
 - Evaluation, release gates and operational failure drills
 - Runnable Python policy-gated agent lab with seven regression tests
+- [Agentic AI Engineering](production-ai-engineering-playbook/agentic_ai/README.md): tool authorization, independent human review and 12 additional tests
 
 [Start learning →](production-ai-engineering-playbook/README.md) · [Run the lab →](production-ai-engineering-playbook/engine.py)
 
