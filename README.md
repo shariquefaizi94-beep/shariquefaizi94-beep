@@ -16,6 +16,18 @@ Bengaluru, India · Open to global relocation
 
 ---
 
+## Flagship project — Production AI Engineering Playbook
+
+[![Explore the playbook](https://img.shields.io/badge/Explore-Production_AI_Engineering_Playbook-147D70?style=for-the-badge)](production-ai-engineering-playbook/README.md)
+
+A vendor-neutral learning path for engineers building **reliable AI agents and platforms**.
+
+- Reference architectures and trust boundaries
+- Evaluation, release gates and operational failure drills
+- Runnable Python policy-gated agent lab with seven regression tests
+
+[Start learning →](production-ai-engineering-playbook/README.md) · [Run the lab →](production-ai-engineering-playbook/engine.py)
+
 ## Start here — Engineering field guides
 
 Practical resources for engineers building distributed systems and AI-powered products.
