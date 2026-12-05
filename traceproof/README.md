@@ -7,6 +7,7 @@
 [![Version](https://img.shields.io/badge/version-0.1.0-167D70?style=flat-square)](pyproject.toml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![MCP](https://img.shields.io/badge/MCP-stdio-405873?style=flat-square)](traceproof/mcp_server.py)
+[![TraceProof checks](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml/badge.svg)](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml)
 [![Tests](https://img.shields.io/badge/local%20tests-33%20passed-167D70?style=flat-square)](tests/)
 [![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/shariquefaizi94-beep?style=flat-square)](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/stargazers)
 
@@ -87,7 +88,7 @@ Try asking your agent: "Check this redacted execution trace against this indepen
 python -m unittest discover -v
 ```
 
-The local suite passed 33 tests, including a live stdio MCP client/server integration using SDK 1.29.0. The MCP test is skipped if the optional SDK is absent.
+A scoped [GitHub Actions workflow](https://github.com/shariquefaizi94-beep/shariquefaizi94-beep/actions/workflows/traceproof.yml) runs the tests when TraceProof files change. The local suite passed 33 tests, including a live stdio MCP client/server integration using SDK 1.29.0. The MCP test is skipped if the optional SDK is absent.
 
 ## Limitations
 
