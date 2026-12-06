@@ -2,7 +2,7 @@
 
 ![Sharique Faizi — Backend & Applied AI Engineer](assets/profile-banner.svg)
 
-<a href="https://github.com/shariquefaizi94-beep/traceproof"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=74DCC8&center=true&vCenter=true&width=640&lines=Your+AI+agent+says+it+succeeded.+Prove+it.;Event-driven+systems+at+2M%2B+events%2Fday;Java+21+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+AWS;LangGraph+%C2%B7+MCP+%C2%B7+Bedrock+%C2%B7+Evaluation" alt="Typing intro" /></a>
+<a href="https://github.com/shariquefaizi94-beep/traceproof"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=74DCC8&center=true&vCenter=true&width=640&lines=Your+AI+agent+says+it+succeeded.+Prove+it.;Event-driven+systems+at+2M%2B+events%2Fday;Prove+the+recovery+before+touching+production;Java+21+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+AWS;LangGraph+%C2%B7+MCP+%C2%B7+Bedrock+%C2%B7+Evaluation" alt="Typing intro" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharique-faizi)
 [![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariquefaizi94@gmail.com)
@@ -30,13 +30,15 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
 
 </div>
 
-> 🔭 Working on **TraceProof** and **AgentDelta** — open-source reliability tooling for AI agents<br>
+> 🔭 Building **TraceProof**, **AgentDelta** and **RecoveryTwin AI** — open-source reliability tooling for AI agents<br>
 > 🤝 Looking for **contributors** — adapters, examples and docs are great first PRs<br>
 > 💼 Open to **senior backend, platform and applied AI** roles
 
 ---
 
 ### 🚀 Featured open source
+
+> **One ecosystem for trustworthy AI agents:** **TraceProof** verifies what an agent did → **AgentDelta** finds which change broke it → **RecoveryTwin** proves a fix is safe before production.
 
 <table>
 <tr>
@@ -76,6 +78,26 @@ git clone https://github.com/shariquefaizi94-beep/AgentDelta
 ![Tests](https://img.shields.io/badge/tests-44_passing-2EA44F?style=flat-square)
 
 [Website](https://shariquefaizi94-beep.github.io/AgentDelta/) · [Architecture](https://github.com/shariquefaizi94-beep/AgentDelta/blob/main/docs/architecture.md) · [AIP-C01 skill map](https://github.com/shariquefaizi94-beep/AgentDelta/blob/main/docs/certification-map.md)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🩺 [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI) — *prove the recovery before touching production*
+An AI agent can suggest a fix that makes an outage worse. RecoveryTwin tests alternative recovery plans for **PostgreSQL saturation, Kafka consumer lag and Redis cache-miss storms** in a 12-tick synthetic workload model, gates them on SLOs and data integrity, and has every decision independently audited by **TraceProof** and regression-tested by **AgentDelta**. Interactive incident workbench, optional Bedrock adapter, zero production writes.
+
+```bash
+pip install git+https://github.com/shariquefaizi94-beep/RecoveryTwin-AI && recoverytwin serve
+```
+
+[![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/RecoveryTwin-AI?style=flat-square&logo=github&color=147D70)](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/stargazers)
+[![CI](https://img.shields.io/github/actions/workflow/status/shariquefaizi94-beep/RecoveryTwin-AI/ci.yml?style=flat-square&label=verification&logo=githubactions&logoColor=white)](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+![Python](https://img.shields.io/badge/Python_3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scope](https://img.shields.io/badge/scope-simulation_only-F2BC75?style=flat-square)
+
+[Quickstart](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI#quickstart) · [Architecture](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md) · [Security](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/security.md) · [Roadmap](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/ROADMAP.md)
 
 </td>
 </tr>
@@ -163,7 +185,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 
 If any of these projects or guides saved you time:
 
-- ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof) or [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) — it helps other engineers find them
+- ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI) — it helps other engineers find them
 - 🍴 **Fork** and try them on your own agent traces — then tell me what broke
 - 🐛 **Open an [issue](https://github.com/shariquefaizi94-beep/traceproof/issues)** with a bug, idea or new framework adapter you'd like to see
 - 🔁 **Share** a guide with your team
