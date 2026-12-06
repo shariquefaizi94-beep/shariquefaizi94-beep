@@ -46,7 +46,16 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
     <img src="assets/diagrams/ecosystem-light.svg" alt="How the three projects fit together: AgentDelta tests every combination of an agent change and gates the release; the agent in use produces an audit trace that TraceProof verifies; TraceProof also verifies AgentDelta's variants and RecoveryTwin's decisions; RecoveryTwin turns AI-suggested incident fixes into an eligible plan for the SRE, and AgentDelta runs a regression contract against it" width="860">
   </picture>
 </p>
-<p align="center"><sub>Animated diagram made with <a href="https://github.com/tt-a1i/archify">Archify</a>. Each project's README has its own architecture diagram, traced to its source code.</sub></p>
+<p align="center"><sub>Animated diagram made with <a href="https://github.com/tt-a1i/archify">Archify</a>. Each project's README has an architecture diagram plus a step-by-step workflow, sequence or lifecycle diagram, traced to its source code.</sub></p>
+
+> **For legacy Java:** **JarProof** checks what your AI says an old JAR does → **MigrateProof** checks the AI's upgrade kept that behaviour.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/java-toolkit-dark.svg">
+    <img src="assets/diagrams/java-toolkit-light.svg" alt="Legacy Java workflow: the AI's claims about a legacy JAR are checked by JarProof; the verified facts guide an AI-assisted upgrade; MigrateProof compares the old and new JAR, reusing JarProof claims as probes; its diff report says whether the upgrade is safe to merge" width="640">
+  </picture>
+</p>
 
 <table>
 <tr>

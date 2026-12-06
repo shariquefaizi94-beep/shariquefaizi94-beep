@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Legacy Java, verified — JarProof and MigrateProof",
+    "output": "java-toolkit.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {"mode": "hidden"}
+  },
+  "lanes": [
+    {"id": "work", "label": "Modernizing a legacy JAR"},
+    {"id": "proof", "label": "Proof"}
+  ],
+  "mainPath": ["jar", "jarproof", "upgrade", "migrateproof", "merge"],
+  "nodes": [
+    {"id": "jar", "lane": "work", "col": 0, "type": "external", "label": "Legacy JAR", "sublabel": "source lost or unread"},
+    {"id": "jarproof", "lane": "proof", "col": 1, "type": "security", "label": "JarProof", "sublabel": "is the AI's explanation true?"},
+    {"id": "upgrade", "lane": "work", "col": 2, "type": "external", "label": "AI-assisted upgrade", "sublabel": "Java 8 → 17, new libraries"},
+    {"id": "migrateproof", "lane": "proof", "col": 3, "type": "security", "label": "MigrateProof", "sublabel": "did the behaviour survive?"},
+    {"id": "merge", "lane": "work", "col": 4, "type": "external", "label": "Safe to merge", "sublabel": "every change named"}
+  ],
+  "edges": [
+    {"id": "e1", "from": "jar", "to": "jarproof", "label": "AI claims", "variant": "emphasis"},
+    {"id": "e2", "from": "jarproof", "to": "upgrade", "label": "verified facts", "variant": "emphasis"},
+    {"id": "e3", "from": "upgrade", "to": "migrateproof", "label": "old vs new", "variant": "emphasis"},
+    {"id": "e4", "from": "jarproof", "to": "migrateproof", "label": "claims as probes", "variant": "dashed"},
+    {"id": "e5", "from": "migrateproof", "to": "merge", "label": "diff report", "variant": "emphasis"}
+  ]
+}
