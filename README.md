@@ -20,7 +20,7 @@
 
 ### 👋 About me
 
-I'm a **backend & applied AI engineer with 7+ years** building distributed systems — currently at **British Telecom**, previously **Accenture** and **Oracle Financial Services**. I design event-driven platforms on Java, Spring Boot, Kafka and AWS, and I build open-source tools that make **AI agents verifiable instead of just impressive**.
+I'm a **backend & applied AI engineer with 7+ years** building distributed systems — currently at **British Telecom**, previously **Accenture** and **Oracle Financial Services**. I design event-driven platforms on Java, Spring Boot, Kafka and AWS, and I build open-source tools that make **AI agents verifiable instead of just impressive** — from auditing what an agent did, to proving an AI-suggested incident fix is safe before it reaches production.
 
 <div align="center">
 
@@ -31,7 +31,7 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
 </div>
 
 > 🔭 Building **TraceProof**, **AgentDelta** and **RecoveryTwin AI** — open-source reliability tooling for AI agents<br>
-> 🤝 Looking for **contributors** — adapters, examples and docs are great first PRs<br>
+> 🤝 Looking for **contributors** — framework adapters, new [RecoveryTwin incident scenarios](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md), examples and docs are great first PRs<br>
 > 💼 Open to **senior backend, platform and applied AI** roles
 
 ---
@@ -145,6 +145,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 | 📘 [**Production AI Engineering Playbook**](production-ai-engineering-playbook/README.md) | Vendor-neutral path for reliable AI agents: reference architectures, evaluation and release gates, [agentic AI](production-ai-engineering-playbook/agentic_ai/README.md), [enterprise RAG](production-ai-engineering-playbook/enterprise_rag/README.md), [Java AI](production-ai-engineering-playbook/java_ai/README.md), [AWS GenAI](production-ai-engineering-playbook/aws_genai/README.md), [LLMOps](production-ai-engineering-playbook/llmops/README.md) and [AI system design](production-ai-engineering-playbook/system_design/README.md) — with runnable labs and tests. |
 | ✅ [**Distributed systems readiness checklist**](guides/distributed-systems.md) | Idempotency, Kafka delivery guarantees, transactional outbox, failure drills and SLOs. |
 | 🤖 [**Reliable AI agents checklist**](guides/reliable-ai-agents.md) | Policy-gated tools, grounding, evaluation and safety testing. |
+| 🩺 [**Safe AI incident recovery — RecoveryTwin architecture**](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md) | How to simulate remediation plans, gate them on SLOs and data integrity, and audit the decision before any production change. See also the [security model](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/security.md). |
 
 ---
 
@@ -159,6 +160,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **AI engineering**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -186,8 +188,8 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 If any of these projects or guides saved you time:
 
 - ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI) — it helps other engineers find them
-- 🍴 **Fork** and try them on your own agent traces — then tell me what broke
-- 🐛 **Open an [issue](https://github.com/shariquefaizi94-beep/traceproof/issues)** with a bug, idea or new framework adapter you'd like to see
+- 🍴 **Fork** and try them on your own agent traces and incidents — then tell me what broke
+- 🐛 **Open an issue** on [TraceProof](https://github.com/shariquefaizi94-beep/traceproof/issues), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta/issues) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/issues) with a bug, idea, framework adapter or incident scenario you'd like to see
 - 🔁 **Share** a guide with your team
 
 <div align="center">
