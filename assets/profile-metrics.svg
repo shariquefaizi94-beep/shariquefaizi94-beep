@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-labelledby="title desc">
+<title id="title">Open-source engineering activity</title>
+<desc id="desc">Six featured repositories with their focus, documented demo evidence and last GitHub push dates.</desc>
+<rect width="1000" height="410" rx="17" fill="#0D1D2D"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="30" y="38" font-size="21" font-weight="bold" fill="#F1F7FA">Open-source engineering activity</text>
+<text x="30" y="61" font-size="13" fill="#9EBACB">Documented demonstrations · public repository metadata</text>
+<text x="970" y="38" text-anchor="end" font-size="12" fill="#7CE2C6">WEEKLY REFRESH</text>
+<rect x="30" y="82" width="460" height="84" rx="9" fill="#142837" stroke="#2D4657"/>
+<rect x="43" y="96" width="4" height="28" rx="2" fill="#7CE2C6"/>
+<text x="58" y="108" fill="#F1F7FA" font-size="17" font-weight="bold">TraceProof</text>
+<text x="58" y="127" fill="#A7C6D3" font-size="13">Audit &amp; evidence</text>
+<text x="58" y="149" fill="#7CE2C6" font-size="13">50 release tests · CLI / MCP</text>
+<text x="477" y="105" fill="#9EBACB" text-anchor="end" font-size="10">LAST PUSH</text>
+<text x="477" y="122" fill="#E0EDF2" text-anchor="end" font-size="12">2026-12-06</text>
+<rect x="510" y="82" width="460" height="84" rx="9" fill="#142837" stroke="#2D4657"/>
+<rect x="523" y="96" width="4" height="28" rx="2" fill="#7CE2C6"/>
+<text x="538" y="108" fill="#F1F7FA" font-size="17" font-weight="bold">AgentDelta</text>
+<text x="538" y="127" fill="#A7C6D3" font-size="13">Agent release evaluation</text>
+<text x="538" y="149" fill="#7CE2C6" font-size="13">12 synthetic trials · 4 variants</text>
+<text x="957" y="105" fill="#9EBACB" text-anchor="end" font-size="10">LAST PUSH</text>
+<text x="957" y="122" fill="#E0EDF2" text-anchor="end" font-size="12">2026-12-06</text>
+<rect x="30" y="178" width="460" height="84" rx="9" fill="#142837" stroke="#2D4657"/>
+<rect x="43" y="192" width="4" height="28" rx="2" fill="#7CE2C6"/>
+<text x="58" y="204" fill="#F1F7FA" font-size="17" font-weight="bold">RecoveryTwin AI</text>
+<text x="58" y="223" fill="#A7C6D3" font-size="13">Incident simulation</text>
+<text x="58" y="245" fill="#7CE2C6" font-size="13">3 synthetic incident scenarios</text>
+<text x="477" y="201" fill="#9EBACB" text-anchor="end" font-size="10">LAST PUSH</text>
+<text x="477" y="218" fill="#E0EDF2" text-anchor="end" font-size="12">2026-12-06</text>
+<rect x="510" y="178" width="460" height="84" rx="9" fill="#142837" stroke="#2D4657"/>
+<rect x="523" y="192" width="4" height="28" rx="2" fill="#7CE2C6"/>
+<text x="538" y="204" fill="#F1F7FA" font-size="17" font-weight="bold">JarProof</text>
+<text x="538" y="223" fill="#A7C6D3" font-size="13">Java reverse engineering</text>
+<text x="538" y="245" fill="#7CE2C6" font-size="13">13 demo claims evaluated</text>
+<text x="957" y="201" fill="#9EBACB" text-anchor="end" font-size="10">LAST PUSH</text>
+<text x="957" y="218" fill="#E0EDF2" text-anchor="end" font-size="12">2026-12-06</text>
+<rect x="30" y="274" width="460" height="84" rx="9" fill="#142837" stroke="#2D4657"/>
+<rect x="43" y="288" width="4" height="28" rx="2" fill="#7CE2C6"/>
+<text x="58" y="300" fill="#F1F7FA" font-size="17" font-weight="bold">MigrateProof</text>
+<text x="58" y="319" fill="#A7C6D3" font-size="13">Java migration safety</text>
+<text x="58" y="341" fill="#7CE2C6" font-size="13">260 demo inputs compared</text>
+<text x="477" y="297" fill="#9EBACB" text-anchor="end" font-size="10">LAST PUSH</text>
+<text x="477" y="314" fill="#E0EDF2" text-anchor="end" font-size="12">2026-12-06</text>
+<rect x="510" y="274" width="460" height="84" rx="9" fill="#142837" stroke="#2D4657"/>
+<rect x="523" y="288" width="4" height="28" rx="2" fill="#7CE2C6"/>
+<text x="538" y="300" fill="#F1F7FA" font-size="17" font-weight="bold">AI Engineering Playbook</text>
+<text x="538" y="319" fill="#A7C6D3" font-size="13">Learning &amp; reference labs</text>
+<text x="538" y="341" fill="#7CE2C6" font-size="13">60 offline checks</text>
+<text x="957" y="297" fill="#9EBACB" text-anchor="end" font-size="10">LAST PUSH</text>
+<text x="957" y="314" fill="#E0EDF2" text-anchor="end" font-size="12">2026-12-06</text>
+<text x="30" y="389" font-size="12" fill="#9EBACB">Demo counts are documented fixtures, not production benchmarks. Dates are from GitHub.</text>
+</g></svg>

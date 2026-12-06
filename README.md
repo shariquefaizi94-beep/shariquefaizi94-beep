@@ -1,8 +1,7 @@
 <div align="center">
 
-![Sharique Faizi — Backend & Applied AI Engineer](assets/profile-banner.svg)
-
-<a href="https://github.com/shariquefaizi94-beep/traceproof"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=74DCC8&center=true&vCenter=true&width=640&lines=Your+AI+agent+says+it+succeeded.+Prove+it.;Event-driven+systems+at+2M%2B+events%2Fday;Prove+the+recovery+before+touching+production;Java+21+%C2%B7+Spring+Boot+%C2%B7+Kafka+%C2%B7+AWS;LangGraph+%C2%B7+MCP+%C2%B7+Bedrock+%C2%B7+Evaluation" alt="Typing intro" /></a>
+<!-- Custom vector identity; all core profile visuals are repository-hosted. -->
+<img src="assets/profile-banner.svg" alt="Sharique Faizi, Backend and Applied AI Engineer — 7+ years, 1M+ API requests/day, 2M+ events/day, technical leadership for 9 engineers" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharique-faizi)
 [![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariquefaizi94@gmail.com)
@@ -10,35 +9,34 @@
 
 ![AWS GenAI Professional](https://img.shields.io/badge/AWS_Certified-Generative_AI_Developer_Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![AWS Developer Associate](https://img.shields.io/badge/AWS_Certified-Developer_Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Profile views](https://komarev.com/ghpvc/?username=shariquefaizi94-beep&style=flat-square&color=147D70&label=Profile+views)
 
-📍 Bengaluru, India · 🌍 Open to global relocation
+**Building reliable distributed systems and evidence-first AI agents.**  
+Bengaluru, India · Open to global relocation
 
-</div>
-
----
-
-### 👋 About me
-
-I'm a **backend & applied AI engineer with 7+ years** building distributed systems — currently at **British Telecom**, previously **Accenture** and **Oracle Financial Services**. I design event-driven platforms on Java, Spring Boot, Kafka and AWS, and I build open-source tools that make **AI agents verifiable instead of just impressive** — from auditing what an agent did, to proving an AI-suggested incident fix is safe before it reaches production.
-
-<div align="center">
-
-| ⚡ Production scale | 🔄 Event streaming | 👥 Technical leadership | 🗓️ Experience |
-| :---: | :---: | :---: | :---: |
-| **1M+** requests/day | **2M+** events/day | Led **9** engineers | **7+** years |
+[Featured work](#featured-work) · [Engineering experience](#engineering-experience) · [Tech stack](#tech-stack) · [Resources](#resources)
 
 </div>
 
-> 🔭 Building **TraceProof**, **AgentDelta**, **RecoveryTwin AI**, **JarProof** and **MigrateProof** — open-source verification tooling for AI agents<br>
-> 🤝 Looking for **contributors** — framework adapters, new [RecoveryTwin incident scenarios](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md), examples and docs are great first PRs<br>
-> 💼 Open to **senior backend, platform and applied AI** roles
+## Featured work
 
----
+I build tools that verify **what AI agents did, what changed, and whether a proposed action is safe**. Start with these six open-source projects.
 
-### 🚀 Featured open source
+| Project | What it solves | Explore |
+| :--- | :--- | :--- |
+| **[TraceProof](https://github.com/shariquefaizi94-beep/traceproof)** | Deterministic AI-agent audit verification: tool scope, approvals, citations, replay and budgets. CLI, MCP, LangGraph and Spring AI. | [Live demo](https://shariquefaizi94-beep.github.io/traceproof/) · [PyPI](https://pypi.org/project/traceproof-agent-audit/) |
+| **[AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta)** | Isolates minimal observed combinations of configuration changes that break an agent release. | [Report explorer](https://shariquefaizi94-beep.github.io/AgentDelta/) · [Architecture](https://github.com/shariquefaizi94-beep/AgentDelta/blob/main/docs/architecture.md) |
+| **[RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI)** | Simulates incident remediation, gates on SLOs/data integrity and audits the decision; no production writes. | [Live demo](https://shariquefaizi94-beep.github.io/RecoveryTwin-AI/) · [Architecture](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md) |
+| **[JarProof](https://github.com/shariquefaizi94-beep/jarproof)** | Verifies AI-generated claims about legacy Java by executing the original JAR. | [Demo](https://github.com/shariquefaizi94-beep/jarproof#try-it-in-60-seconds) |
+| **[MigrateProof](https://github.com/shariquefaizi94-beep/migrateproof)** | Detects behavioral regressions between old and AI-upgraded Java binaries. | [Demo](https://github.com/shariquefaizi94-beep/migrateproof#try-it-in-60-seconds) |
+| **[Production AI Engineering Playbook](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook)** | Vendor-neutral learning path with runnable labs in agentic AI, RAG, LLMOps, Java and AWS. | [Start learning](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook#start-in-five-minutes) |
 
-> **One ecosystem for trustworthy AI agents:** **TraceProof** verifies what an agent did → **AgentDelta** finds which change broke it → **RecoveryTwin** proves a fix is safe before production.
+<p align="center"><img src="assets/profile-metrics.svg" width="100%" alt="Six featured projects: documented demonstration evidence and public GitHub push dates"></p>
+<p align="center"><sub>Activity reflects public GitHub metadata from the latest refresh; demonstration counts are documented project fixtures, not production benchmarks. <a href="scripts/profile_metrics.py">Dashboard source</a>.</sub></p>
+
+<details>
+<summary><b>How the projects work together — architecture diagrams</b></summary>
+
+> **AI agent lifecycle:** AgentDelta evaluates release changes → TraceProof audits agent executions → RecoveryTwin assesses incident-remediation proposals in simulation.
 
 <p align="center">
   <picture>
@@ -56,6 +54,11 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
     <img src="assets/diagrams/java-toolkit-light.svg" alt="Legacy Java workflow: the AI's claims about a legacy JAR are checked by JarProof; the verified facts guide an AI-assisted upgrade; MigrateProof compares the old and new JAR, reusing JarProof claims as probes; its diff report says whether the upgrade is safe to merge" width="640">
   </picture>
 </p>
+
+</details>
+
+<details>
+<summary><b>Full project catalog — setup commands, CI and documentation</b></summary>
 
 <table>
 <tr>
@@ -190,9 +193,41 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 
 </details>
 
----
+</details>
 
-### 📚 Free learning resources
+## Engineering experience
+
+**Backend & applied AI engineer with 7+ years of experience** at British Telecom, previously Accenture and Oracle Financial Services.
+
+| Production engineering | Highlights |
+| :--- | :--- |
+| Distributed services | 8 Java/Spring Boot microservices serving 1M+ daily requests |
+| Event-driven architecture | Kafka pipelines processing 2M+ daily events |
+| Performance engineering | p99 latency improved from approximately 450 ms to 180 ms |
+| Technical leadership | Technical design and mentoring for a cross-geography team of 9 engineers |
+| AI & automation | LangGraph workflow orchestration, MCP tooling, retrieval evaluation and human-in-the-loop guardrails |
+
+Focused on **Senior / Staff Backend Engineering, AI Platform Engineering and Technical Lead** opportunities, with a reliability-first approach.
+
+## Tech stack
+
+<div align="center">
+
+**Backend & distributed systems**
+
+![Java, Spring, Kafka, PostgreSQL, Redis, Elasticsearch](https://skillicons.dev/icons?i=java,spring,kafka,postgres,redis,elasticsearch&theme=dark)
+
+**AI engineering**
+
+Python · FastAPI · LangGraph · LangChain · Spring AI · MCP · Amazon Bedrock · RAG · Evaluation
+
+**Cloud & reliability**
+
+![AWS, Docker, Kubernetes, Terraform, Prometheus, Grafana, GitHub Actions](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,prometheus,grafana,githubactions&theme=dark)
+
+</div>
+
+## Resources
 
 | Resource | What you'll learn |
 | :--- | :--- |
@@ -201,41 +236,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 | 🤖 [**Reliable AI agents checklist**](guides/reliable-ai-agents.md) | Policy-gated tools, grounding, evaluation and safety testing. |
 | 🩺 [**Safe AI incident recovery — RecoveryTwin architecture**](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md) | How to simulate remediation plans, gate them on SLOs and data integrity, and audit the decision before any production change. See also the [security model](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/security.md). |
 
----
 
-### 🛠️ Tech stack
-
-<div align="center">
-
-**Backend & data**<br>
-![Java](https://img.shields.io/badge/Java_17%2F21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**AI engineering**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-334155?style=for-the-badge)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-**Cloud & reliability**<br>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
-
----
 
 ### ⭐ Support the work
 
@@ -253,3 +254,4 @@ If any of these projects or guides saved you time:
 **AI may propose. Evidence must prove.**
 
 </div>
+

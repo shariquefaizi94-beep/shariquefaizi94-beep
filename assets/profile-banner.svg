@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title"><title id="title">Sharique Faizi — Backend and Applied AI Engineer</title><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1426"/><stop offset="1" stop-color="#19344E"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#456581" stroke-opacity=".20"/></pattern></defs><rect width="1000" height="250" rx="18" fill="url(#bg)"/><rect width="1000" height="250" rx="18" fill="url(#grid)"/><g font-family="Arial,Helvetica,sans-serif"><text x="48" y="48" fill="#80E3CD" font-size="15" font-weight="bold" letter-spacing="3">ENGINEERING PORTFOLIO</text><text x="46" y="112" fill="#F8FAFC" font-size="54" font-weight="bold">Sharique Faizi</text><text x="49" y="151" fill="#B9D5EA" font-size="25">Backend &amp; Applied AI Engineer</text><path d="M49 174H615" stroke="#50758B"/><text x="49" y="207" fill="#D7E6F3" font-size="18">Distributed systems  /  Cloud platforms  /  Reliable AI agents</text></g><g stroke="#74DCC8" stroke-width="2" fill="none"><path d="M710 70L795 40 902 84 900 175 795 213 710 172Z M710 70L795 125 902 84 M795 40V125L900 175 M795 125V213 M710 172L795 125"/><circle cx="795" cy="125" r="29" fill="#153B4B"/><circle cx="795" cy="125" r="10" fill="#83E6CF"/><circle cx="710" cy="70" r="7" fill="#83E6CF"/><circle cx="795" cy="40" r="7" fill="#83E6CF"/><circle cx="902" cy="84" r="7" fill="#83E6CF"/><circle cx="900" cy="175" r="7" fill="#83E6CF"/><circle cx="795" cy="213" r="7" fill="#83E6CF"/><circle cx="710" cy="172" r="7" fill="#83E6CF"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="308" viewBox="0 0 1000 308" role="img" aria-labelledby="title desc">
+<title id="title">Sharique Faizi — Backend and Applied AI Engineer</title>
+<desc id="desc">Seven years of software engineering, one million daily API requests, two million daily Kafka events, technical leadership for nine engineers. AWS Certified Generative AI Developer Professional.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071321"/><stop offset="1" stop-color="#153748"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9AB7CF" stroke-opacity=".08"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#39B8A3" stop-opacity=".24"/><stop offset="1" stop-color="#39B8A3" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="308" rx="20" fill="url(#bg)"/>
+<rect width="1000" height="308" rx="20" fill="url(#grid)"/>
+<ellipse cx="830" cy="100" rx="190" ry="130" fill="url(#glow)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <rect x="36" y="25" width="7" height="7" rx="3.5" fill="#82E8CB"/>
+  <text x="54" y="34" font-size="13" font-weight="bold" letter-spacing="2" fill="#80DFC7">ENGINEERING PORTFOLIO  /  BENGALURU, INDIA</text>
+  <text x="34" y="93" font-size="52" font-weight="bold" fill="#F4F8FC">Sharique Faizi</text>
+  <text x="37" y="129" font-size="25" fill="#D3E4F0">Backend &amp; Applied AI Engineer</text>
+  <text x="37" y="158" font-size="17" fill="#A8C4D2">Distributed systems · Cloud platforms · Reliable AI agents</text>
+  <rect x="36" y="175" width="488" height="30" rx="15" fill="#213848" stroke="#4D737D"/>
+  <circle cx="52" cy="190" r="5" fill="#FFB85D"/>
+  <text x="65" y="195" fill="#F9E0BE" font-size="14" font-weight="bold">AWS Certified Generative AI Developer – Professional</text>
+  <g stroke="#385865" stroke-width="1"><path d="M36 222H964"/><path d="M269 236V282M504 236V282M739 236V282"/></g>
+  <g font-size="30" font-weight="bold" fill="#86E5CB"><text x="36" y="261">7+</text><text x="294" y="261">1M+</text><text x="529" y="261">2M+</text><text x="764" y="261">9</text></g>
+  <g font-size="14" fill="#B7CDDA"><text x="36" y="284">Years of experience</text><text x="294" y="284">Daily API requests</text><text x="529" y="284">Daily events</text><text x="764" y="284">Engineers led</text></g>
+</g>
+<g transform="translate(700 44)" font-family="Arial,Helvetica,sans-serif">
+  <g fill="none" stroke="#537E86" stroke-width="1.5"><path d="M25 32H111L155 84H234M25 136H111L155 84M111 32V136"/><circle cx="155" cy="84" r="43" stroke-dasharray="3 7"/></g>
+  <g fill="#132D3B" stroke="#79D6C0" stroke-width="1.5"><rect x="0" y="18" width="60" height="28" rx="7"/><rect x="0" y="122" width="60" height="28" rx="7"/><rect x="124" y="65" width="62" height="38" rx="8"/><rect x="207" y="70" width="57" height="28" rx="7"/></g>
+  <g fill="#D9F4EB" font-size="10" font-weight="bold" text-anchor="middle"><text x="30" y="36">EVENTS</text><text x="30" y="140">AGENTS</text><text x="155" y="81">POLICY</text><text x="155" y="95">GATE</text><text x="235" y="88">PROOF</text></g>
+  <circle cx="111" cy="32" r="4" fill="#80DFC7"/><circle cx="111" cy="136" r="4" fill="#80DFC7"/><circle cx="199" cy="84" r="4" fill="#80DFC7"/>
+  <text x="132" y="170" text-anchor="middle" font-size="11" letter-spacing="2" fill="#82E8CB">EVIDENCE FIRST</text>
+</g></svg>
