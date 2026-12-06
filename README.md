@@ -30,7 +30,7 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
 
 </div>
 
-> 🔭 Building **TraceProof**, **AgentDelta**, **RecoveryTwin AI** and **JarProof** — open-source verification tooling for AI agents<br>
+> 🔭 Building **TraceProof**, **AgentDelta**, **RecoveryTwin AI**, **JarProof** and **MigrateProof** — open-source verification tooling for AI agents<br>
 > 🤝 Looking for **contributors** — framework adapters, new [RecoveryTwin incident scenarios](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md), examples and docs are great first PRs<br>
 > 💼 Open to **senior backend, platform and applied AI** roles
 
@@ -130,6 +130,23 @@ pip install "git+https://github.com/shariquefaizi94-beep/jarproof.git" && jarpro
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🔁 [MigrateProof](https://github.com/shariquefaizi94-beep/migrateproof) — *your AI upgraded the Java code. Did the behaviour survive?*
+Runs the same inputs against the **old JAR and the new JAR** after an AI-assisted Java 8 → 21 or Spring Boot upgrade, and reports every method whose behaviour changed, with evidence. No expected values needed: the old JAR is the reference. Inputs are generated from the bytecode itself; JarProof claims add domain cases. Catches changed rounding, off-by-one dates, normalisation changes and removed APIs (with rename hints). MCP server, `--strict` CI gate.
+
+```bash
+pip install "git+https://github.com/shariquefaizi94-beep/migrateproof.git" && migrateproof demo
+```
+
+[![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/migrateproof?style=flat-square&logo=github&color=147D70)](https://github.com/shariquefaizi94-beep/migrateproof/stargazers)
+[![CI](https://img.shields.io/github/actions/workflow/status/shariquefaizi94-beep/migrateproof/ci.yml?style=flat-square&label=verification&logo=githubactions&logoColor=white)](https://github.com/shariquefaizi94-beep/migrateproof/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+![Java](https://img.shields.io/badge/Java_17%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### ☕ [Backend Engineering Portfolio](https://github.com/shariquefaizi94-beep/backend-portfolio-projects)
@@ -170,7 +187,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 
 | Resource | What you'll learn |
 | :--- | :--- |
-| 📘 [**Production AI Engineering Playbook**](production-ai-engineering-playbook/README.md) | Vendor-neutral path for reliable AI agents: reference architectures, evaluation and release gates, [agentic AI](production-ai-engineering-playbook/agentic_ai/README.md), [enterprise RAG](production-ai-engineering-playbook/enterprise_rag/README.md), [Java AI](production-ai-engineering-playbook/java_ai/README.md), [AWS GenAI](production-ai-engineering-playbook/aws_genai/README.md), [LLMOps](production-ai-engineering-playbook/llmops/README.md) and [AI system design](production-ai-engineering-playbook/system_design/README.md) — with runnable labs and tests. |
+| 📘 [**Production AI Engineering Playbook**](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook) | Free, vendor-neutral guide to reliable AI agents: architecture, evals, [agentic AI](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/blob/main/agentic_ai/README.md), [enterprise RAG](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/blob/main/enterprise_rag/README.md), [Java AI](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/blob/main/java_ai/README.md), [AWS GenAI](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/blob/main/aws_genai/README.md), [LLMOps](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/blob/main/llmops/README.md) and [AI system design](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/blob/main/system_design/README.md), with 60 runnable offline checks and reading paths by role. [![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/production-ai-engineering-playbook?style=flat-square&logo=github&color=147D70)](https://github.com/shariquefaizi94-beep/production-ai-engineering-playbook/stargazers) |
 | ✅ [**Distributed systems readiness checklist**](guides/distributed-systems.md) | Idempotency, Kafka delivery guarantees, transactional outbox, failure drills and SLOs. |
 | 🤖 [**Reliable AI agents checklist**](guides/reliable-ai-agents.md) | Policy-gated tools, grounding, evaluation and safety testing. |
 | 🩺 [**Safe AI incident recovery — RecoveryTwin architecture**](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md) | How to simulate remediation plans, gate them on SLOs and data integrity, and audit the decision before any production change. See also the [security model](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/security.md). |
@@ -215,7 +232,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 
 If any of these projects or guides saved you time:
 
-- ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI) or [JarProof](https://github.com/shariquefaizi94-beep/jarproof) — it helps other engineers find them
+- ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI), [JarProof](https://github.com/shariquefaizi94-beep/jarproof) or [MigrateProof](https://github.com/shariquefaizi94-beep/migrateproof) — it helps other engineers find them
 - 🍴 **Fork** and try them on your own agent traces and incidents — then tell me what broke
 - 🐛 **Open an issue** on [TraceProof](https://github.com/shariquefaizi94-beep/traceproof/issues), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta/issues) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/issues) with a bug, idea, framework adapter or incident scenario you'd like to see
 - 🔁 **Share** a guide with your team
