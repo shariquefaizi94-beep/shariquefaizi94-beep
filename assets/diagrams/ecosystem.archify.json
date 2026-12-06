@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Trustworthy AI agents — three open-source tools",
+    "output": "ecosystem.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "change", "type": "external", "label": "Agent change", "sublabel": "model, prompt, tools, access" },
+    { "id": "agentdelta", "type": "backend", "label": "AgentDelta", "sublabel": "which change breaks it?", "tag": "before release" },
+    { "id": "agent", "type": "external", "label": "AI agent in use", "sublabel": "tool calls, approvals" },
+    { "id": "traceproof", "type": "security", "label": "TraceProof", "sublabel": "did it obey the policy?", "tag": "independent verifier" },
+    { "id": "incident", "type": "external", "label": "Production incident", "sublabel": "AI-suggested fixes" },
+    { "id": "recoverytwin", "type": "backend", "label": "RecoveryTwin AI", "sublabel": "is the fix safe?", "tag": "simulation only" },
+    { "id": "sre", "type": "external", "label": "SRE decision", "sublabel": "verified recovery plan" }
+  ],
+  "connections": [
+    { "id": "c-ad", "from": "change", "to": "agentdelta", "label": "every combination", "variant": "emphasis" },
+    { "id": "ad-agent", "from": "agentdelta", "to": "agent", "label": "release gate", "variant": "emphasis" },
+    { "id": "agent-tp", "from": "agent", "to": "traceproof", "label": "audit trace", "variant": "emphasis" },
+    { "id": "ad-tp", "from": "agentdelta", "to": "traceproof", "label": "verify variants", "variant": "security" },
+    { "id": "inc-rt", "from": "incident", "to": "recoverytwin", "label": "candidate fixes", "variant": "emphasis" },
+    { "id": "rt-tp", "from": "recoverytwin", "to": "traceproof", "label": "audit decision", "variant": "security" },
+    { "id": "ad-rt", "from": "agentdelta", "to": "recoverytwin", "label": "regression contract", "variant": "dashed" },
+    { "id": "rt-sre", "from": "recoverytwin", "to": "sre", "label": "eligible plan", "variant": "emphasis" }
+  ]
+}

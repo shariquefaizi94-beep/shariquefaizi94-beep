@@ -40,6 +40,14 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
 
 > **One ecosystem for trustworthy AI agents:** **TraceProof** verifies what an agent did → **AgentDelta** finds which change broke it → **RecoveryTwin** proves a fix is safe before production.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/ecosystem-dark.svg">
+    <img src="assets/diagrams/ecosystem-light.svg" alt="How the three projects fit together: AgentDelta tests every combination of an agent change and gates the release; the agent in use produces an audit trace that TraceProof verifies; TraceProof also verifies AgentDelta's variants and RecoveryTwin's decisions; RecoveryTwin turns AI-suggested incident fixes into an eligible plan for the SRE, and AgentDelta runs a regression contract against it" width="860">
+  </picture>
+</p>
+<p align="center"><sub>Animated diagram made with <a href="https://github.com/tt-a1i/archify">Archify</a>. Each project's README has its own architecture diagram, traced to its source code.</sub></p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
