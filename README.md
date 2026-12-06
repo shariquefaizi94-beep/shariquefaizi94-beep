@@ -30,7 +30,7 @@ I'm a **backend & applied AI engineer with 7+ years** building distributed syste
 
 </div>
 
-> 🔭 Building **TraceProof**, **AgentDelta** and **RecoveryTwin AI** — open-source reliability tooling for AI agents<br>
+> 🔭 Building **TraceProof**, **AgentDelta**, **RecoveryTwin AI** and **JarProof** — open-source verification tooling for AI agents<br>
 > 🤝 Looking for **contributors** — framework adapters, new [RecoveryTwin incident scenarios](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md), examples and docs are great first PRs<br>
 > 💼 Open to **senior backend, platform and applied AI** roles
 
@@ -106,6 +106,26 @@ pip install git+https://github.com/shariquefaizi94-beep/RecoveryTwin-AI && recov
 ![Scope](https://img.shields.io/badge/scope-simulation_only-F2BC75?style=flat-square)
 
 [Quickstart](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI#quickstart) · [Architecture](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/architecture.md) · [Security](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/docs/security.md) · [Roadmap](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/blob/main/ROADMAP.md)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🔍 [JarProof](https://github.com/shariquefaizi94-beep/jarproof) — *AI proposes what a legacy JAR does. The JAR decides.*
+Verified reverse engineering for Java. An AI agent reads decompiled code and proposes what each method does; JarProof turns every claim into a real test, runs it against the **original JAR** and marks it **verified, refuted or invalid** with evidence. It catches off-by-one boundaries, wrong rounding modes, hidden state and invented methods. MCP server for Claude Code and Cursor, Vineflower decompilation, CI gate, no API key.
+
+```bash
+pip install "git+https://github.com/shariquefaizi94-beep/jarproof.git" && jarproof demo
+```
+
+[![Stars](https://img.shields.io/github/stars/shariquefaizi94-beep/jarproof?style=flat-square&logo=github&color=147D70)](https://github.com/shariquefaizi94-beep/jarproof/stargazers)
+[![CI](https://img.shields.io/github/actions/workflow/status/shariquefaizi94-beep/jarproof/ci.yml?style=flat-square&label=verification&logo=githubactions&logoColor=white)](https://github.com/shariquefaizi94-beep/jarproof/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+![Java](https://img.shields.io/badge/Java_17%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python_3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[How it works](https://github.com/shariquefaizi94-beep/jarproof#how-it-works) · [Use with your AI agent](https://github.com/shariquefaizi94-beep/jarproof#use-with-your-ai-agent) · [Claims format](https://github.com/shariquefaizi94-beep/jarproof#the-claims-format)
 
 </td>
 </tr>
@@ -195,7 +215,7 @@ Discovers the implicit assumptions hiding in a codebase — Kafka ordering, idem
 
 If any of these projects or guides saved you time:
 
-- ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI) — it helps other engineers find them
+- ⭐ **Star** [TraceProof](https://github.com/shariquefaizi94-beep/traceproof), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI) or [JarProof](https://github.com/shariquefaizi94-beep/jarproof) — it helps other engineers find them
 - 🍴 **Fork** and try them on your own agent traces and incidents — then tell me what broke
 - 🐛 **Open an issue** on [TraceProof](https://github.com/shariquefaizi94-beep/traceproof/issues), [AgentDelta](https://github.com/shariquefaizi94-beep/AgentDelta/issues) or [RecoveryTwin AI](https://github.com/shariquefaizi94-beep/RecoveryTwin-AI/issues) with a bug, idea, framework adapter or incident scenario you'd like to see
 - 🔁 **Share** a guide with your team
