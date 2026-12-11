@@ -227,6 +227,14 @@ Python · FastAPI · LangGraph · LangChain · Spring AI · MCP · Amazon Bedroc
 
 </div>
 
+## LeetCode
+
+<div align="center">
+
+[![LeetCode stats](https://leetcard.jacoblin.cool/4k2FDQt3JN?theme=light,dark&ext=heatmap)](https://leetcode.com/u/4k2FDQt3JN/)
+
+</div>
+
 ## Resources
 
 | Resource | What you'll learn |
